@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Winter Credit Optimization</title>
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #1f1f1f; --muted: #5f6368; --link: #0b57d0; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #141414; --fg: #e8eaed; --muted: #9aa0a6; --link: #8ab4f8; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1rem 3rem; }
+  h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 1rem; }
+  h2 { font-size: 1.1rem; margin: 2rem 0 0.5rem; }
+  a { color: var(--link); }
+  .muted { color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Winter Credit Optimization</h1>
+  <p>A personal, non-commercial home automation. It helps one household earn Hydro-Québec's Winter Credit by using less electricity during the winter peak events that Hydro-Québec announces.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Reads Hydro-Québec's public schedule of peak events.</li>
+    <li>Adjusts the household's own Google Nest thermostat around each event: it preheats before the event, lowers the heat setpoint during it, and restores the previous setpoint afterwards.</li>
+    <li>Pauses charging of the household's own Tesla during the event and resumes it afterwards.</li>
+  </ul>
+
+  <h2>Who can use it</h2>
+  <p>Only its developer, with their own accounts and devices. There is no sign-up and no public access. The app runs in the developer's own Google Cloud project.</p>
+
+  <p><a href="privacy.html">Privacy policy</a></p>
+
+  <p class="muted">Not affiliated with or endorsed by Hydro-Québec, Google or Tesla. Google Nest and Tesla are trademarks of their respective owners.</p>
+</main>
+</body>
+</html>
